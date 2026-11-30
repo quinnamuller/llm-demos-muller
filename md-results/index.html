@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 Maryland Gubernatorial Election Results</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="page-header">
+      <h1>2026 Maryland Gubernatorial Results</h1>
+      <p class="subtitle">Statewide totals and county-by-county breakdown</p>
+    </header>
+
+    <section class="card" aria-labelledby="statewide-heading">
+      <div class="section-header">
+        <h2 id="statewide-heading">Statewide Results</h2>
+        <span id="statewide-total-badge" class="badge"></span>
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Candidate</th>
+              <th class="num">Votes</th>
+              <th class="num">Percentage</th>
+              <th class="bar-col">Vote Share</th>
+            </tr>
+          </thead>
+          <tbody id="statewide-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="county-heading">
+      <div class="section-header">
+        <h2 id="county-heading">County Results</h2>
+        <div class="select-group">
+          <label for="county-select">Select Jurisdiction:</label>
+          <select id="county-select"></select>
+        </div>
+      </div>
+
+      <p id="county-total-text" class="county-meta"></p>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Candidate</th>
+              <th class="num">Votes</th>
+              <th class="num">Percentage</th>
+              <th class="bar-col">Vote Share</th>
+            </tr>
+          </thead>
+          <tbody id="county-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
